@@ -45,4 +45,12 @@ section {
   .heroImg {
     width: 100%;
   }
+
+  .hamburgerIcon {
+    display: flex;
+  }
+
+  .navList {
+    display: none;
+  }
 }

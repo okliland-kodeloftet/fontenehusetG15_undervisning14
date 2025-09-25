@@ -27,7 +27,7 @@
           </li>
         </ul>
         <img
-          onclick="hamburgerToggle()"
+          id="hamburgerImg"
           class="hamburgerIcon"
           src="hamburger.png"
           alt="Hamburger meny ikon"
@@ -42,7 +42,12 @@
       </section>
 
       <section id="extra">
-        <h1>Her legger vi til mer</h1>
+        <button id="addChange">Trykk for endring</button>
+        <div id="textContainer"> <!-- Få et barn/element til -->
+          <h1 id="heading">Her legger vi til mer</h1> <!-- Bytte ut teksten med noe fra JS -->
+          <p id="paragraph"></p> <!-- Gi tekst fra JS -->
+        </div>
+        <img id="image" src="" alt=""> <!-- Får src og alt fra JS -->
       </section>
 
     <footer class="footer">
